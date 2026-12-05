@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en-US" class="nojs">
+<head>
+<script>document.documentElement.className='js';</script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Live On Air Radio Music Review | Thank You</title>
+<meta name="description" content="Your DANNYREESE70 LIVE order.">
+<link rel="canonical" href="https://liveonairradiomusicreview.com/thanks/"><meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#111111">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Live On Air Radio Music Review"><meta property="og:title" content="Live On Air Radio Music Review | Thank You"><meta property="og:description" content="Your DANNYREESE70 LIVE order."><meta property="og:url" content="https://liveonairradiomusicreview.com/thanks/">
+<meta property="og:image" content="https://liveonairradiomusicreview.com/img/show-logo.png"><meta property="og:image:width" content="1000"><meta property="og:image:height" content="1000">
+<meta name="twitter:card" content="summary"><meta name="twitter:title" content="Live On Air Radio Music Review | Thank You"><meta name="twitter:description" content="Your DANNYREESE70 LIVE order."><meta name="twitter:image" content="https://liveonairradiomusicreview.com/img/show-logo.png">
+<link rel="icon" href="/img/show-logo-sm.png" type="image/png"><link rel="apple-touch-icon" href="/img/show-icon-512.png">
+<link rel="stylesheet" href="/style.css?v=20261202a">
+</head>
+<body class="show-page">
+<header class="sh-head"><div class="sh-bar"><a class="sh-logo" href="/" aria-label="DANNYREESE70 LIVE: The Music Review Show home"><img src="/img/show-logo-sm.webp" width="46" height="46" alt=""><span class="sh-name"><b>LIVE ON AIR RADIO MUSIC REVIEW</b><small>DANNYREESE70 LIVE: The Music Review Show</small></span></a><nav class="sh-nav" aria-label="Main"><a href="/">Live Show</a><a href="/submit/">Submit Your Song</a><a href="/vote/">Vote</a><a href="/coaching/">Coaching</a><a href="/sponsor/">Sponsor</a><a href="/terms/">Terms</a></nav></div></header>
+<main id="main">
+<section class="hero"><div class="wrap"><p class="brand-big">LIVE ON AIR RADIO MUSIC REVIEW</p><h1 id="th-h">Checking your order…</h1><p class="lead" id="th-p"></p>
+<div class="radio-now" id="radio-now" hidden role="region" aria-label="Live on the radio">
+<p>📻 Live on the radio right now: <b>LIVE ON AIR RADIO MUSIC REVIEW</b> — listen at liveonairradiomusicreview.ismyradio.com</p>
+<p><span class="btn radio-nolink">Listen on the radio</span></p>
+</div>
+</div></section>
+<section class="wrap prose"><div id="th-up" style="display:none"><h2>Want to be played sooner?</h2><p class="cta-row"><button class="btn big" data-t="cut" type="button">Cut the Line</button><button class="btn big red" data-t="super" type="button">Super Cut (or $30 more from Cut)</button></p><p id="th-um" class="small"></p></div>
+<p class="center"><a class="btn big" href="/">Watch the show</a> <a class="btn ghost" href="/vote/">Vote page</a> <a class="btn ghost" href="/coaching/">Artist coaching</a></p></section>
+<script src="/js/show-common.js?v=20261202a" defer></script>
+<script>(function(){var q=new URLSearchParams(location.search),$=function(i){return document.getElementById(i)},tries=0;
+var PN={cut:'Cut the Line',super:'Super Cut the Line',extra:'Extra Song',check:'Quick Song Check',full:'Full Review',plan:'Get Heard Plan',bundle:'Bundle',tip:'Your tip'};
+function load(){fetch('/api/show/status?'+q.toString()).then(function(r){return r.json()}).then(function(j){
+  var o=j.order,s=j.sub;
+  if(o&&o.status==='pending'&&tries<8){tries++;$('th-h').textContent='Confirming your payment…';$('th-p').textContent='This usually takes a few seconds.';setTimeout(load,3500);return}
+  if(o&&o.status==='pending'){$('th-h').textContent='Payment not confirmed yet';$('th-p').innerHTML='If you completed checkout, give it a minute and refresh. '+(o.pay_url?'<a href="'+o.pay_url+'">Return to checkout</a>':'');return}
+  if(o&&o.status==='paid'){$('th-h').textContent='Payment received. Thank you!';
+    var m=PN[o.product]||'Your order';
+    if(o.kind==='coach')$('th-p').textContent=m+' is being prepared and will be emailed to you in a few minutes.';
+    else if(o.kind==='tip')$('th-p').textContent='Thank you for the tip!';
+    else if(o.kind==='sponsor'){var sid=(o.sponsor&&o.sponsor.id)||''; var href='/sponsor/?edit=1'+(sid?('&id='+encodeURIComponent(sid)):'')+(o.id?('&o='+encodeURIComponent(o.id)):''); $('th-p').innerHTML='Your sponsorship is confirmed. You can add or change your logo, short video, message, or website anytime (no extra payment): <a href="'+href+'">Update your sponsorship</a>.';}
+    else $('th-p').textContent=m+' is confirmed.';}
+  else if(s){$('th-h').textContent='You\'re in!'}
+  else{$('th-h').textContent='Thank you';}
+  if(j.slot_text)$('th-p').textContent=($('th-p').textContent+' '+j.slot_text).trim();
+  if(s&&s.kind==='main'&&s.tier==='free'&&s.status==='queued'){$('th-up').style.display='block'}
+  if(s&&s.kind==='main'&&s.tier==='cut'&&s.status==='queued'){$('th-up').style.display='block';document.querySelector('[data-t=cut]').style.display='none'}
+  document.querySelectorAll('[data-t]').forEach(function(b){b.onclick=function(){$('th-um').textContent='Opening checkout…';fetch('/api/show/pay',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({id:q.get('id'),t:q.get('t'),tier:b.dataset.t})}).then(function(r){return r.json()}).then(function(x){if(x.ok)location.href=x.pay_url;else $('th-um').textContent=x.error||'Not available.'})}});
+}).catch(function(){$('th-h').textContent='Thank you';})}load()})();</script>
+</main>
+<footer class="sh-foot"><p><b class="brandline">LIVE ON AIR RADIO MUSIC REVIEW</b><br><b>DANNYREESE70 LIVE: The Music Review Show</b><br>Your Song. Live On Air. The People Vote.</p><p>May contain explicit lyrics. 18+ / listener discretion advised.</p><p><a href="/">Live Show</a> · <a href="https://free.my-control-panel.eu/public/free_live_on_air_radio_music_review_24c66" target="_blank" rel="noopener">24/7 Radio</a> · <a href="/submit/">Submit Your Song</a> · <a href="/vote/">Vote</a> · <a href="/coaching/">Coaching</a> · <a href="/sponsor/">Sponsor</a> · <a href="/terms/">Terms</a> · <a href="https://www.facebook.com/groups/1863685811426069" target="_blank" rel="noopener">Facebook Group</a> · <a href="https://www.youtube.com/@GetYourSongPlayedLIVE" target="_blank" rel="noopener">YouTube</a> · <a href="https://www.reddit.com/r/GetYourSongPlayedLive/" target="_blank" rel="noopener">Reddit</a> · <a href="https://www.tiktok.com/@getyoursongplayedl" target="_blank" rel="noopener">TikTok</a></p><p>&copy; 2026 DANNYREESE70. Live daily, every day, 4:00 PM to midnight CT.</p></footer>
+</body></html>

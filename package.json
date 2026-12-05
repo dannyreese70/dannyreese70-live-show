@@ -1,0 +1,15 @@
+{
+  "name": "dannyreese70-live-show",
+  "private": true,
+  "description": "DANNYREESE70 LIVE — free live radio music-review show for independent artists",
+  "license": "MIT",
+  "author": "Danny Reese",
+  "scripts": {
+    "deploy:pages": "wrangler pages deploy site --project-name=dannyreese70-live-show",
+    "deploy:chat": "wrangler deploy --config domain-redirect/wrangler.toml",
+    "deploy:cron": "wrangler deploy --config cron-worker/wrangler.toml"
+  },
+  "devDependencies": {
+    "wrangler": "^4.169.0"
+  }
+}

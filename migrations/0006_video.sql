@@ -1,0 +1,3 @@
+ALTER TABLE submissions ADD COLUMN video_bytes INTEGER DEFAULT 0;
+ALTER TABLE submissions ADD COLUMN video_ready INTEGER DEFAULT 0;
+ALTER TABLE submissions ADD COLUMN audio_ready INTEGER DEFAULT 1;

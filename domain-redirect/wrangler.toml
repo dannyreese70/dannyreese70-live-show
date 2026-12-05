@@ -1,0 +1,33 @@
+# Public snapshot of the show-domain + live-chat worker.
+# Secrets stay in the Cloudflare dashboard, not in this file.
+
+name = "dr70-domain-redirect"
+main = "worker.js"
+compatibility_date = "2026-10-01"
+workers_dev = false
+
+routes = [
+  { pattern = "liveonairradiomusicreview.com", custom_domain = true },
+  { pattern = "www.liveonairradiomusicreview.com", custom_domain = true },
+]
+
+[[durable_objects.bindings]]
+name = "CHAT"
+class_name = "ChatRoomV3"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["ChatRoom"]
+
+[[migrations]]
+tag = "v2"
+renamed_classes = [{ from = "ChatRoom", to = "ChatRoomV2" }]
+
+[[migrations]]
+tag = "v3"
+renamed_classes = [{ from = "ChatRoomV2", to = "ChatRoomV3" }]
+
+# Secrets: SHOW_TICK_KEY
+# Optional vars:
+# [vars]
+# UPSTREAM = "https://dannyreese70.pages.dev"

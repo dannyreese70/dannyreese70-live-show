@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Co-Host Desk | LIVE ON AIR Radio Music Review</title>
+<link rel="stylesheet" href="/style.css">
+<style>
+body.staff-dash{background:#111;color:#f2efe9;margin:0}
+.staff-wrap{max-width:860px;margin:0 auto;padding:18px 14px 60px}
+.staff-wrap h1{color:#c9a0ff;font-size:28px;margin:.2em 0 .4em}
+.staff-wrap h2{color:#ffc107;font-size:20px;margin:1.4em 0 .5em}
+.banner-view{background:#3a2a00;border:2px solid #ffc107;color:#ffc107;font-weight:800;text-align:center;padding:8px 12px;border-radius:8px;margin:0 0 16px;letter-spacing:.3px}
+.card{background:#1c1c1c;border:2px solid #333;border-radius:12px;padding:14px 16px;margin:12px 0}
+.money{display:flex;gap:10px;flex-wrap:wrap}
+.money div{flex:1;min-width:140px;background:#111;border:1px solid #333;border-radius:10px;padding:12px}
+.money b{display:block;font-size:22px;color:#ffc107}
+.money small{color:#aaa}
+label{display:grid;gap:4px;font-weight:600;margin:8px 0}
+input,select,textarea{font:inherit;padding:10px;border-radius:8px;border:2px solid #444;background:#000;color:#fff}
+button, .btn{font:inherit;font-weight:700;background:#ffc107;color:#000;border:0;border-radius:8px;padding:10px 14px;cursor:pointer}
+button.g,.btn.g{background:transparent;color:#ffc107;border:2px solid #ffc107}
+.promo{border:1px solid #333;border-radius:10px;padding:12px;margin:10px 0;background:#141414}
+.promo h3{margin:0 0 8px;color:#c9a0ff;font-size:16px}
+.promo pre{white-space:pre-wrap;font:15px/1.4 ui-sans-serif,system-ui,sans-serif;margin:0 0 8px;color:#f2efe9}
+.rowbtns{display:flex;gap:8px;flex-wrap:wrap}
+.ok{color:#7d7}.bad{color:#f77}.note{color:#aaa;font-size:14px}
+.tips li{margin:6px 0}
+.hidden{display:none}
+table{width:100%;border-collapse:collapse;font-size:14px}
+td,th{border-bottom:1px solid #333;padding:6px 4px;text-align:left}
+.badge{display:inline-block;background:#4b2a6a;color:#e6d4ff;border-radius:999px;padding:2px 8px;font-size:12px;font-weight:800;margin-left:6px}
+</style>
+</head>
+<body class="staff-dash show-page">
+<div class="banner-view hidden" id="view-banner">Viewing as Meg (admin)</div>
+<div class="staff-wrap">
+<p><a href="https://liveonairradiomusicreview.com/">← Live show &amp; chat</a></p>
+<h1>Co-Host Desk <span class="badge" id="badge">⭐ CO-HOST</span></h1>
+<p>Signed in as <b id="who">Meg Sable</b>. This page is just for you.</p>
+<p id="msg"></p>
+
+<div class="card" id="name-card">
+  <h2>Your chat name</h2>
+  <p class="note">This is the name people see in the live chat next to your Co-Host badge. You can change it anytime.</p>
+  <label>Chat name <input id="chat-name" maxlength="20"></label>
+  <button type="button" id="save-name">Save name</button>
+</div>
+
+<div class="card" id="payouts-card">
+  <h2>My Payouts</h2>
+  <p>You get one third of what the show site takes in (after refunds). You choose how you get paid — no approval needed.</p>
+  <div class="money">
+    <div><small>Your share so far</small><b id="m-share">$0.00</b></div>
+    <div><small>Already sent to you</small><b id="m-paid">$0.00</b></div>
+    <div><small>Balance owed</small><b id="m-owed">$0.00</b></div>
+  </div>
+  <div id="method-box">
+    <h3 style="color:#ffc107">How you get paid</h3>
+    <p class="note">Save a PayPal email or paypal.me, a Cash App $cashtag, a Venmo handle, a Zelle email or phone, or a short note. Do not enter bank account, routing, card numbers or passwords.</p>
+    <label>Method
+      <select id="pay-method">
+        <option value="paypal">PayPal (email or paypal.me)</option>
+        <option value="cashapp">Cash App ($cashtag)</option>
+        <option value="venmo">Venmo (@handle)</option>
+        <option value="zelle">Zelle (email or phone)</option>
+        <option value="other">Other (short note)</option>
+      </select>
+    </label>
+    <label>Handle or note <input id="pay-handle" maxlength="120" placeholder="paypal.me/yourname, $cashtag, @handle…"></label>
+    <button type="button" id="save-pay">Save payout method</button>
+  </div>
+  <h3 style="color:#ffc107">Payout history</h3>
+  <div id="pay-hist"><p class="note">None yet.</p></div>
+</div>
+
+<div class="card">
+  <h2>Promo posts for your own pages</h2>
+  <p>Use these on your own X, Facebook, Instagram, TikTok, Threads, Bluesky or music sites. Click Copy, then paste. There is a version with a clickable link, and a plain-text address for music-site comments where links get flagged.</p>
+  <div id="promos"></div>
+</div>
+
+<div class="card">
+  <h2>Stay safe, don't get blocked</h2>
+  <ul class="tips" id="tips"></ul>
+</div>
+</div>
+<script src="/js/cohost-dash.js?v=20261122a"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+# Public snapshot. Replace the database ID. Secrets stay in the dashboard.
+
+name = "dr70-show-cron"
+main = "worker.js"
+compatibility_date = "2026-10-01"
+workers_dev = false
+
+[triggers]
+crons = ["* * * * *"]
+
+[[d1_databases]]
+binding = "SHOWDB"
+database_name = "dr70-show"
+database_id = "<SHOWDB_DATABASE_ID>"
+
+# Secrets: SHOW_TICK_KEY, BREVO_API_KEY, DANNY_EMAIL, CASTER_PRIVATE_TOKEN,
+# and optional YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET, YOUTUBE_REFRESH_TOKEN

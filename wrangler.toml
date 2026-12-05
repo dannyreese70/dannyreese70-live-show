@@ -1,0 +1,27 @@
+# Public snapshot. Replace placeholder IDs with your own Cloudflare resources.
+# Put secrets in `wrangler pages secret` / the dashboard — never in this file.
+
+name = "dannyreese70-live-show"
+pages_build_output_dir = "site"
+compatibility_date = "2026-10-01"
+
+[[kv_namespaces]]
+binding = "SHOWAUDIO"
+id = "<SHOWAUDIO_KV_ID>"
+
+[[d1_databases]]
+binding = "SHOWDB"
+database_name = "dr70-show"
+database_id = "<SHOWDB_DATABASE_ID>"
+
+[ai]
+binding = "AI"
+
+# Secrets to set in the dashboard (do not put values here):
+# SHOW_TICK_KEY, SQUARE_TOKEN, BREVO_API_KEY, DANNY_EMAIL,
+# SESSION_KEY, ADMIN_KEY, FROM_EMAIL (optional; defaults in code)
+#
+# Optional vars:
+# [vars]
+# SHOW_ORIGIN = "https://liveonairradiomusicreview.com"
+# PAY_MODE = "live"

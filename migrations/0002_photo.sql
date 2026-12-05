@@ -1,0 +1,1 @@
+ALTER TABLE submissions ADD COLUMN photo_bytes INTEGER DEFAULT 0;
